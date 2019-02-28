@@ -12,7 +12,7 @@ First, why the focus on GitHub? There are a few reasons:
 
 GitHub is by no means perfect. It introduces a whole new vocabulary to the revision process (branches? Forks? Pull requests?) and a new set of tools that people may not be using anywhere else. That said, it is a place to start... So, let's start!
 
-**This documentation assumes that you have either installed the [GitHub Desktop](https://desktop.github.com/) software or the [git CLI tools](https://help.github.com/en/articles/set-up-git).**
+**This documentation assumes that you have installed the [GitHub Desktop](https://desktop.github.com/) software and/or the [git CLI tools](https://help.github.com/en/articles/set-up-git) and that you have a GitHub account. For more on getting started with GitHub Desktop, see (https://help.github.com/en/desktop/getting-started-with-github-desktop).**
 
 At a high level, here are the steps:
 
