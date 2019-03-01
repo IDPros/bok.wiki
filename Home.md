@@ -1,1 +1,1 @@
-Welcome to bht BoK wiki! This will be the home for various process guidance and how-to information that authors and reviewers may need to submit and review content. A list of wiki pages is available in the right-side ToC on this screen.
+Welcome to the BoK wiki! This will be the home for various process guidance and how-to information that authors and reviewers may need to submit and review content. A list of wiki pages is available in the right-side ToC on this screen.
