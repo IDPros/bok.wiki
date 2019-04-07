@@ -18,7 +18,7 @@ GitHub is by no means perfect. It introduces a whole new vocabulary to the revis
 # Step By Step
 At a high level, here are the steps:
 
-## 1. The author 'forks' the bok master repository into their own private repository.
+## 1. The author 'forks' the bok master repository into their own private repository. (You must fork the master repository; you can not fork a branch by itself.)
 
 Go to https://github.com/IDPros/bok and click on the “Fork” button in the upper right quadrant of your screen.
 It will likely ask you “Where should we fork bok?” If it give you that option, select your own repository. When GitHub is done forking the repository into your account, everything will look the same as on https://github.com/IDPros/bok except it will show your accountname/bok.
